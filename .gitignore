@@ -1,0 +1,10 @@
+# исходные фото (уже вшиты в index.html как base64, в репозитории не нужны)
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# служебное
+Thumbs.db
+desktop.ini
+.DS_Store
